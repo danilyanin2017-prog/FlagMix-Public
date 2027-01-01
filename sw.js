@@ -1,6 +1,6 @@
 /* FlagMix PWA — only cache local app resources, never sign-in routes. */
 // Increment VERSION when publishing changes to the app shell or artwork.
-const VERSION='7.2.0';
+const VERSION='7.2.2';
 const SHELL_CACHE='flagmix-pwa-shell-'+VERSION, IMAGE_CACHE='flagmix-pwa-images-6.2.0';
 const root=self.registration.scope, absolute=p=>new URL(p,root).href;
 const shellFiles=['index.html','countries.js','historical.js','symbols.js','territories.js','historical-territories.js','historical-territories-extra.js','territory-render.js','union-map-data.js','union-map-historical-data.js','union-map.js','atlas-year.js','atlas-year-data.json','custom-art.js','studio.js','manual-history.js','manual.js','pwa.js','manifest.webmanifest','offline-assets.json','historical-sources.html','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','icons/icon-180.png'];
